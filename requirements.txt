@@ -1,0 +1,9 @@
+Flask==2.3.3
+gunicorn
+joblib
+numpy
+scikit-learn
+pytesseract
+Pillow
+opencv-python
+xgboost
